@@ -1,31 +1,16 @@
-# Rocky Linux 職訓與網路基礎筆記
+# 職訓班學習筆記
 
-繁體中文複習筆記。建議在自己的實驗 VM 依序練習。
+| 課程 | 學習內容 | 快速入口 |
+| --- | --- | --- |
+| [Rocky Linux](Rocky-Linux/) | Linux 操作、伺服器建置與服務排錯 | [課堂指令版](Rocky-Linux/rocky-linux-command-notes/) · [指令速查](Rocky-Linux/Linux_指令速查.md) |
+| [區域網路實務](Networking/) | ITN 01–12、區網實務與 Cisco 網路基礎摘要 | [子網切割](Networking/ITN/08.md#vlsm) · [服務排錯](Networking/ITN/12.md) |
+| [CCNA 與企業網路](CCNA/) | 交換、路由、網路服務、管理及故障排除 | [IOS 入門](CCNA/chapters/01.md) · [實作複習](CCNA/practice.md) |
+| [共用資源](Resources/資源索引.md) | Cisco、CCNA 與 iPAS 課程及考試連結 | [資源索引](Resources/資源索引.md) |
 
-## Rocky 課程紀錄
+## 從問題開始
 
-[指令版課堂筆記](./rocky-linux-command-notes/)從學習目的出發，逐條說明指令的用途、參數、常用寫法與驗收方式。
+- **同一個 VLAN 內可以通，跨 VLAN 就失敗** → [先確認主機把封包交給誰](Networking/ITN/07.md)，再查 [VLAN 與 trunk](CCNA/chapters/02.md) 和 [跨 VLAN 路由](CCNA/chapters/05.md)。
+- **電腦沒有取得 IPv4 位址** → 比對 [Cisco DHCPv4](CCNA/chapters/12.md) 和 [Rocky Linux DHCP 服務](Rocky-Linux/2026-12-07-rocky-network-services.md) 的設定。
+- **網站開不起來** → [分辨 DNS、連線與應用層問題](Networking/ITN/12.md)，再看 [Linux 網頁服務](Rocky-Linux/2026-12-04-rocky-server-beginners.md)。
 
-- [11/26～12/2：套件、權限、磁碟、排程與備份](./2026-11-26-to-12-02-rocky-course-reconstruction.md)
-- [12/3：GNU Hello、XFS 專案配額、網路與 Nginx](./2026-12-03-rocky-linux-beginners.md)
-- [12/4：PHP-FPM、Apache、Samba、SELinux 與 Squid 排錯](./2026-12-04-rocky-server-beginners.md)
-- [12/7：DHCP、內網 DNS、Squid 與 Avahi](./2026-12-07-rocky-network-services.md)
-- [12/8：NFS、FTP／FTPS、Postfix 與 IMAPS](./2026-12-08-rocky-file-and-mail-services.md)
-
-## Linux 與編輯器
-
-- [UNIX 詳細筆記](./01_UNIX_%E8%A9%B3%E7%B4%B0%E7%AD%86%E8%A8%98_ELI5.md)
-- [Linux 指令速查](./Linux_%E6%8C%87%E4%BB%A4%E9%80%9F%E6%9F%A5.md)
-- [Linux 常用指令](./liunx%E5%B8%B8%E7%94%A8%E6%8C%87%E4%BB%A4.md)
-- [vi／Vim 指令與按鍵速查](./vi_%E6%8C%87%E4%BB%A4%E8%88%87%E6%8C%89%E9%8D%B5%E9%80%9F%E6%9F%A5.md)
-
-## 網路基礎與考試資源
-
-- [區域網路實務精簡版](./%E5%8D%80%E5%9F%9F%E7%B6%B2%E8%B7%AF%E5%AF%A6%E5%8B%99_%E7%B2%BE%E7%B0%A1%E7%AD%86%E8%A8%98.md)
-- [區域網路實務詳細版](./%E5%8D%80%E5%9F%9F%E7%B6%B2%E8%B7%AF%E5%AF%A6%E5%8B%99_%E8%A9%B3%E7%B4%B0%E7%AD%86%E8%A8%98.md)
-- [Cisco 第 1～4 章](./Cisco_Course1~4_%E7%B2%BE%E7%B0%A1%E7%AD%86%E8%A8%98.md)
-- [Cisco 第 5～8 章](./Cisco_Course5~8_%E7%B2%BE%E7%B0%A1%E7%AD%86%E8%A8%98.md)
-- [Cisco 第 9～13 章](./Cisco_Course9~13_%E7%B2%BE%E7%B0%A1%E7%AD%86%E8%A8%98.md)
-- [Cisco／CCNA／iPAS 官方資源索引](./%E8%B3%87%E6%BA%90%E7%B4%A2%E5%BC%95.md)
-
-這裡只放經整理的筆記與公開來源連結，不附私人環境資料、原始歷史、講義原檔或課程全文。
+本倉庫收錄繁體中文學習摘要與實驗示例。每門課有獨立目錄，講義原檔、私人設定與試題不收錄。
