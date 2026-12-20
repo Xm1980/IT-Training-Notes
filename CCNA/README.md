@@ -1,6 +1,6 @@
 # CCNA 與企業網路
 
-[課程總覽](../) · [ITN 基礎](../Networking/) · [實作複習](practice.md)
+[課程總覽](../) · [ITN 基礎 12 章](ITN/) · [Cisco 課程筆記](../CiscoCurseNote/) · [實作複習](practice.md)
 
 ## 00｜課程導讀
 
